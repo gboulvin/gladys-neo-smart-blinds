@@ -2,11 +2,9 @@
 
 Neo Smart Blinds motorized blinds and shutters: open, close, position
 
-_Intégration Neo Smart Blinds pour Gladys Assistant._
-
 An external integration for [Gladys Assistant](https://gladysassistant.com), built with the official SDK [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js) (`^0.16.1`), from the [official JavaScript template](https://github.com/GladysAssistant/integration-template-js).
 
-> Status: in development. Follow the progress in the [issues](https://github.com/gboulvin/gladys-neo-smart-blinds/issues).
+Controls Neo Smart Blinds blinds locally through the Neo Smart Controller HTTP API (open, close, stop, position). Note: the protocol follows the Home Assistant integration and has not been tested against real hardware by the author.
 
 ## Install
 
